@@ -1,17 +1,36 @@
-# React + Vite
+# Florist
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Een responsive bloemenwinkelwebsite gebouwd met React, Vite en Bootstrap.
 
-Currently, two official plugins are available:
+## Starten
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm install
+npm run dev
+```
 
-## React Compiler
+Maak voor een productieversie en controle de volgende opdrachten:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm run build
+npm run lint
+```
 
-## Expanding the ESLint configuration
+## Gebruikte technieken
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Florist-website
+- **React-componenten** verdelen de pagina in herbruikbare delen, zoals de
+  carousel en de categoriekaarten. React houdt de interface bij wanneer de
+  categoriegegevens binnenkomen.
+- **Bootstrap 5** levert het responsive grid, de navigatiebalk en de
+  carousel-styling. Bootstrap-klassen en breakpoints zorgen voor drie
+  lay-outstappen: één kolom op mobiel, twee op tablet en drie op desktop voor
+  de categorieën.
+- **React-state** bestuurt de mobiele navigatie en carousel, zodat knopacties
+  direct de zichtbare inhoud aanpassen.
+- **CSS-mediaqueries** verfijnen de ruimte, afbeeldingsverhoudingen en
+  typografie per schermformaat.
+- **`fetch()` en `useEffect`** halen `public/categories.json` op zodra de
+  pagina wordt geladen. De laadstatus, fouten en opruiming van de fetch worden
+  afgehandeld.
+- **Semantische HTML en alt-teksten** maken de inhoud toegankelijker voor
+  schermlezers en andere hulptechnologie.
